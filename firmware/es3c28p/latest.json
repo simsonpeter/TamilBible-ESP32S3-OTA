@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.40",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.40.bin",
-  "size": 1431520,
-  "sha256": "2ba76b964643377ae2f17fe5b6a40d0b7152adf028af44312b1b191053b1027d",
-  "notes": "v1.0.19: Compact player titles, remove custom Wi-Fi glyph, circular original station artwork with slow rotation during radio playback."
+  "version": "1.0.41",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.41.bin",
+  "size": 1433104,
+  "sha256": "af7ebd78232437febc99d4822387afdd5cce6dc0030a79cd35d1057d64632a65",
+  "notes": "TC RADIOS OS 2.3: validated rotary mode memory, five sound profiles including Night, adjustable screensaver (Off/2/5/10 min), and premium Now Playing. All 10 device tests passed."
 }
