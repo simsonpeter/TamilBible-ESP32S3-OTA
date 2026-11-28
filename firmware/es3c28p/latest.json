@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.42",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.42.bin",
-  "size": 1447792,
-  "sha256": "66dd8a20a10c60d288295ea85f4ef95d026977d20f5a4b18ba4ea2d5d1fdb304",
-  "notes": "TC RADIOS: Screen Off keeps radio, Bible, music and podcasts playing. Quick Settings and phone remote controls; first touch or rotary action wakes only. Internet OTA remains enabled. Hardware verification pending."
+  "version": "1.0.43",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.43.bin",
+  "size": 1481984,
+  "sha256": "30d584c38a665bbd2140877d108558d0727b7f195461561fab74c1f2a6177070",
+  "notes": "Listening Pack: auto screen off, 6 radio presets, 5 Bible history entries, gentle alarm, 3 listening shortcuts and radio recovery. Home > Listening. Hardware testing pending."
 }
