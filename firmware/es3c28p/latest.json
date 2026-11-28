@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.44",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.44.bin",
-  "size": 1482672,
-  "sha256": "0f65d4e3040a1f727a04f6ab7a45af5942e5a0166ec6a3a6677959865e77183a",
+  "version": "1.0.45",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.45.bin",
+  "size": 1483056,
+  "sha256": "6f38ded4ab8e0597a1d6a101ff9affc703767aaf0500a39bad1d32cb0bd02962",
   "notes": "Listening Pack: auto screen off, 6 radio presets, 5 Bible history entries, gentle alarm, 3 listening shortcuts and radio recovery. Home > Listening. Hardware testing pending."
 }
