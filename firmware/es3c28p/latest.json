@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.45",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.45.bin",
-  "size": 1483056,
-  "sha256": "6f38ded4ab8e0597a1d6a101ff9affc703767aaf0500a39bad1d32cb0bd02962",
-  "notes": "Listening Pack: auto screen off, 6 radio presets, 5 Bible history entries, gentle alarm, 3 listening shortcuts and radio recovery. Home > Listening. Hardware testing pending."
+  "version": "1.0.46",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.46.bin",
+  "size": 1496784,
+  "sha256": "cc037bfd1d4c6cca4c7e4fbd726ca973b6b49a2aa58a4aa5f8e4fbb0714fdcf1",
+  "notes": "Bible progress: elapsed/total chapter time, tap-to-seek, pause/resume and saved-position restart after Wi-Fi connects. All Listening Pack features retained. Saves every 5 sec. Hardware testing pending."
 }
