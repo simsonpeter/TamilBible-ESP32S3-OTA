@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.49",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.49.bin",
-  "size": 1840016,
-  "sha256": "53867ca644a797e13820393ead80e67acafe140ab7d1ea4ec06379696fb8bd5d",
-  "notes": "Music and podcast HTTPS retries and diagnostics; hardware validation pending. Weather issue unresolved."
+  "version": "1.0.50",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.50.bin",
+  "size": 1847136,
+  "sha256": "1ac7f968e155e98c4a8d4d834201a048980ca5a7d928948c0acda02c25a4ac44",
+  "notes": "Music and podcast HTTPS clock synchronization and connection timeouts; OTA slot diagnostics. Hardware validation pending."
 }
