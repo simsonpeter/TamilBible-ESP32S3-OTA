@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.47",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.47.bin",
-  "size": 1839264,
-  "sha256": "b250c5129733dfe43d2256a86bd67f51fb299f86a874d1c166b1761acc878fe6",
-  "notes": "Disables automatic robot eyes activation to address playback interference. Hardware testing pending."
+  "version": "1.0.49",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.49.bin",
+  "size": 1840016,
+  "sha256": "53867ca644a797e13820393ead80e67acafe140ab7d1ea4ec06379696fb8bd5d",
+  "notes": "Music and podcast HTTPS retries and diagnostics; hardware validation pending. Weather issue unresolved."
 }
