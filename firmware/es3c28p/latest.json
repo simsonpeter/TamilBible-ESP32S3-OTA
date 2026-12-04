@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.50",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.50.bin",
-  "size": 1847136,
-  "sha256": "1ac7f968e155e98c4a8d4d834201a048980ca5a7d928948c0acda02c25a4ac44",
-  "notes": "Music and podcast HTTPS clock synchronization and connection timeouts; OTA slot diagnostics. Hardware validation pending."
+  "version": "1.0.51",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.51.bin",
+  "size": 1841856,
+  "sha256": "efe7d13efa481fddb2f8b28f8495f61ad3c1bea4808b4eb0bf905c2195005bbe",
+  "notes": "Bible progress: elapsed/total chapter time, tap-to-seek, pause/resume and saved-position restart after Wi-Fi connects. All Listening Pack features retained. Saves every 5 sec. Hardware testing pending."
 }
