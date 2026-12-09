@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.54",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.54.bin",
-  "size": 1848032,
-  "sha256": "028fe7c659d34cdb10d6990fb7664f474de5bfcdbf5811b4b9f06cfb525e31b6",
-  "notes": "Bible progress: elapsed/total chapter time, tap-to-seek, pause/resume and saved-position restart after Wi-Fi connects. All Listening Pack features retained. Saves every 5 sec. Hardware testing pending."
+  "version": "1.0.55",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.55.bin",
+  "size": 1848128,
+  "sha256": "d5fbe0cde8e9e740a53dc5e73d1b8c2130e15355109a3eb3bad3361a50786b1a",
+  "notes": "Touch refresh fix: ignore inactive home and media touches, update volume region only, and debounce touch release. Existing audio and applications retained. Hardware testing pending."
 }
