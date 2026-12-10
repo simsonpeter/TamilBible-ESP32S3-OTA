@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.55",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.55.bin",
-  "size": 1848128,
-  "sha256": "d5fbe0cde8e9e740a53dc5e73d1b8c2130e15355109a3eb3bad3361a50786b1a",
-  "notes": "Touch refresh fix: ignore inactive home and media touches, update volume region only, and debounce touch release. Existing audio and applications retained. Hardware testing pending."
+  "version": "1.0.56",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.56.bin",
+  "size": 1848400,
+  "sha256": "fb8fc59b115f48acf00d2c0e00f96cc22a706c96664149c59a1e4a64aae26183",
+  "notes": "Weather HTTPS connection retries, explicit timeouts, HTTP/1.0 and last successful readings retained. Existing features retained. Hardware testing pending."
 }
