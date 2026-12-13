@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.75",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.75.bin",
-  "size": 1827136,
-  "sha256": "e8b95ab19042825f9433211aa63c1e55bd9b62ace98b7d313cdc16acad3c2892",
-  "notes": "Removes Podcasts and its phone controls. Music and Radio are unchanged; Messages remains removed. Hardware testing pending."
+  "version": "1.0.76",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.76.bin",
+  "size": 1838544,
+  "sha256": "671ef7ab5542abd135b546bd70bc78132c4e5d26998f8fb52c84653a381fced6",
+  "notes": "Adds isolated Messages with a built-in NJC sermon list. No external RAM required. Podcasts stays removed. Hardware playback pending."
 }
