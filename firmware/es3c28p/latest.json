@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.70",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.70.bin",
-  "size": 1846576,
-  "sha256": "1d9bebd4e4280a230656c5c3e320849ba354d508e81d1335e3f27f23bf327223",
-  "notes": "Adds a one-time clean restart for low-memory update checks. Messages retained. Hardware validation pending."
+  "version": "1.0.71",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.71.bin",
+  "size": 1845888,
+  "sha256": "426ddbbd905de39fdd77371dbf209e3949913fe4a610c6e74600348f916bea4e",
+  "notes": "Moves the Messages catalogue into PSRAM so it no longer requires 105 KB of main memory to open. Hardware validation pending."
 }
