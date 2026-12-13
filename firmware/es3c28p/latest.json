@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.76",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.76.bin",
-  "size": 1838544,
-  "sha256": "671ef7ab5542abd135b546bd70bc78132c4e5d26998f8fb52c84653a381fced6",
-  "notes": "Adds isolated Messages with a built-in NJC sermon list. No external RAM required. Podcasts stays removed. Hardware playback pending."
+  "version": "1.0.77",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.77.bin",
+  "size": 1841392,
+  "sha256": "c8e2fc5f0e415864e9cfb283d2ca2d24a8e8402444d843d49e43723e7a23ddb5",
+  "notes": "Adds a cleaner Messages list and a dedicated sermon player with pause, stop and progress. Other apps unchanged. Hardware testing pending."
 }
