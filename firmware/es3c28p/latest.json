@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.74",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.74.bin",
-  "size": 1837936,
-  "sha256": "016f1900501729b8d399a0de9c92e3e6b132ed306c9ecca31174428f5099e241",
-  "notes": "Removes the Messages feature. Preserves Music and Podcasts and retains the lightweight station list and secure OTA recovery. Hardware testing pending."
+  "version": "1.0.75",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.75.bin",
+  "size": 1827136,
+  "sha256": "e8b95ab19042825f9433211aa63c1e55bd9b62ace98b7d313cdc16acad3c2892",
+  "notes": "Removes Podcasts and its phone controls. Music and Radio are unchanged; Messages remains removed. Hardware testing pending."
 }
