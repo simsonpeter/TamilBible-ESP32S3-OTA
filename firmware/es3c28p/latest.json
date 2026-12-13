@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.66",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.66.bin",
-  "size": 1840928,
-  "sha256": "762c45da321f3023b15cc30798d5ca918fecbad2d7ce9343f9d9ced8bb258a3e",
+  "version": "1.0.67",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.67.bin",
+  "size": 1841424,
+  "sha256": "8c7c35bf2e7a2a25ab64a2a700f98ba69d8071a382d280e8706b4d4f27e7e4b2",
   "notes": "Weather HTTPS connection retries, explicit timeouts, HTTP/1.0 and last successful readings retained. Existing features retained. Hardware testing pending."
 }
