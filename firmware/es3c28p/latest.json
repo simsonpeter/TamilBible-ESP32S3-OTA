@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.69",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.69.bin",
-  "size": 1846128,
-  "sha256": "3f4a0d0d8ab236197fcb4638b49f175ae239d62a5275a6f52ad08b4cb89f26fc",
-  "notes": "Adds Messages for the shared NJC sermon catalogue. Phone uploader not included. Hardware playback not yet verified."
+  "version": "1.0.70",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.70.bin",
+  "size": 1846576,
+  "sha256": "1d9bebd4e4280a230656c5c3e320849ba354d508e81d1335e3f27f23bf327223",
+  "notes": "Adds a one-time clean restart for low-memory update checks. Messages retained. Hardware validation pending."
 }
