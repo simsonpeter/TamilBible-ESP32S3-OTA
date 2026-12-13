@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.71",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.71.bin",
-  "size": 1845888,
-  "sha256": "426ddbbd905de39fdd77371dbf209e3949913fe4a610c6e74600348f916bea4e",
-  "notes": "Moves the Messages catalogue into PSRAM so it no longer requires 105 KB of main memory to open. Hardware validation pending."
+  "version": "1.0.72",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.72.bin",
+  "size": 1846240,
+  "sha256": "4a99922d6cd7692e10ca5506d25231f8425490fc44239a7318938fd04ae5f3d8",
+  "notes": "Moves the Radio, Music, Podcasts and Messages catalogues into extra RAM to reduce memory failures. Hardware validation pending."
 }
