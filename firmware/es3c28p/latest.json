@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.77",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.77.bin",
-  "size": 1841392,
-  "sha256": "c8e2fc5f0e415864e9cfb283d2ca2d24a8e8402444d843d49e43723e7a23ddb5",
-  "notes": "Adds a cleaner Messages list and a dedicated sermon player with pause, stop and progress. Other apps unchanged. Hardware testing pending."
+  "version": "1.0.78",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.78.bin",
+  "size": 1842224,
+  "sha256": "36bd8d0273c280ce61a0d5f65c3dc64688545e6aa91df1b889f03a9cc7627d04",
+  "notes": "Shows the preacher for each sermon and handles Archive M4A recordings sent as audio/mpeg in Messages only. Hardware testing pending."
 }
