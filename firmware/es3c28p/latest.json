@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.82",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.82.bin",
-  "size": 1845264,
-  "sha256": "2b19ff1e09f68b3bc65a1534ad9c9a300070cf8e76750ac8406889c310a601d7",
+  "version": "1.0.83",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.83.bin",
+  "size": 1845216,
+  "sha256": "0480966913e51c52b9a682c967f50cacf7a2472fb59dde5c27ee998a6adc3d7f",
   "notes": "Messages reads original M4A audio tracks directly and skips interleaved metadata. Keeps pastor names. No audio files changed. Hardware testing pending."
 }
