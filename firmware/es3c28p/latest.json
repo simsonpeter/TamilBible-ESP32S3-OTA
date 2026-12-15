@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.86",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.86.bin",
-  "size": 1846048,
-  "sha256": "97d37fe37506690a7eb5aff45c8bb3fa9b84ae9223d4a65848862ce9289d23fd",
-  "notes": "Restores LVGL for monochrome and keeps eight selectable saved themes. Messages stays disabled and the rotary starts in Volume mode."
+  "version": "1.0.87",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.87.bin",
+  "size": 1846784,
+  "sha256": "6707fb3cfa6910c39c8a74db9f3fe23b9e24a5063f72ba129cae147bcc5879d3",
+  "notes": "Quick Settings is available from the main screens, including Bible. Back returns to the previous screen. LVGL themes and Volume on startup remain."
 }
