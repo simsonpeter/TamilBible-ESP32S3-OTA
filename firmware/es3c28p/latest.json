@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.88",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.88.bin",
-  "size": 1847264,
-  "sha256": "66dd4b0e3ca5586dd67be36f248d0090de0b3fb186d8b4a4a66137467b8f52dc",
-  "notes": "Quick Settings uses a gear icon in the header without moving Bible Reset. Back returns to the previous screen."
+  "version": "1.0.89",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.89.bin",
+  "size": 1846960,
+  "sha256": "0131212bd46d3c1daa200cdd3be615350bb7a54341075d40724e78e9437a67d7",
+  "notes": "Weather retries on Wi-Fi and Night Clock refreshes its temperature automatically."
 }
