@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.84",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.84.bin",
-  "size": 1844432,
-  "sha256": "8bd7cbd608b294d31292a26b8e570ca147a59b855e0eeb6fe4320753cbd44eb0",
-  "notes": "Messages reads original M4A audio tracks directly and skips interleaved metadata. Keeps pastor names. No audio files changed. Hardware testing pending."
+  "version": "1.0.86",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.86.bin",
+  "size": 1846048,
+  "sha256": "97d37fe37506690a7eb5aff45c8bb3fa9b84ae9223d4a65848862ce9289d23fd",
+  "notes": "Restores LVGL for monochrome and keeps eight selectable saved themes. Messages stays disabled and the rotary starts in Volume mode."
 }
