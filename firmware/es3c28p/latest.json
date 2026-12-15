@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.91",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.91.bin",
-  "size": 1847728,
-  "sha256": "2c35ab59f8980cf49b852e5d9e07b51987e530763a160fc50bbbbfd6ced70a51",
+  "version": "1.0.92",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.92.bin",
+  "size": 1847808,
+  "sha256": "d2f5c62622feba878738176c74ae304044f1c30c962b3fed478726b5c884536c",
   "notes": "Weather retries on Wi-Fi and Night Clock refreshes its temperature automatically."
 }
