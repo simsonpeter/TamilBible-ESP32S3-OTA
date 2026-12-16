@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.98",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.98.bin",
+  "version": "1.0.99",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.99.bin",
   "size": 1848176,
-  "sha256": "ff9e0dc01853b133d82354fbb973b76a9e374d43c89dfca614b022ad2893abd5",
+  "sha256": "335bc28028bbd8cf331ae8355b0e842b638d8a5e4ba416931b707dbf69dca0f3",
   "notes": "Lightweight LVGL startup screen with existing stable clock. Hardware testing pending."
 }
