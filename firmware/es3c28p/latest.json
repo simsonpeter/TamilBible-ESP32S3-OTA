@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.99",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.99.bin",
-  "size": 1848176,
-  "sha256": "335bc28028bbd8cf331ae8355b0e842b638d8a5e4ba416931b707dbf69dca0f3",
-  "notes": "Lightweight LVGL startup screen with existing stable clock. Hardware testing pending."
+  "version": "1.0.100",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.100.bin",
+  "size": 1848208,
+  "sha256": "1464f515f1df179482311053ffcb43e44fefc59c3429615a545f23144fbcb363",
+  "notes": "Touchscreen Power and Restart in Quick Settings; RESET wake fallback for faulty rotary switch. Hardware testing pending."
 }
