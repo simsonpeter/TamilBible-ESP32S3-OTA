@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.100",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.100.bin",
-  "size": 1848208,
-  "sha256": "1464f515f1df179482311053ffcb43e44fefc59c3429615a545f23144fbcb363",
-  "notes": "Touchscreen Power and Restart in Quick Settings; RESET wake fallback for faulty rotary switch. Hardware testing pending."
+  "version": "1.0.101",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.101.bin",
+  "size": 1848368,
+  "sha256": "cce079bfc3205ba466dd3da3fadbf70cd83c9085faf89b356759ab554921bc74",
+  "notes": "Restores Sound Studio and all five saved audio presets. Hardware testing pending."
 }
