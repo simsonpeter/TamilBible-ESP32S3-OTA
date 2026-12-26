@@ -1,8 +1,8 @@
 {
   "board": "ES3C28P",
-  "version": "1.0.102",
-  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.102.bin",
-  "size": 1848368,
-  "sha256": "06e88c3b8fba7d169258ebec413af8df9e617a959c6ae3db622fb8604b32a922",
-  "notes": "Refreshes the live radio catalogue with SYNC and normalizes expired Zeno stream URLs. Other features unchanged. Hardware testing pending."
+  "version": "1.0.103",
+  "url": "https://raw.githubusercontent.com/simsonpeter/TamilBible-ESP32S3-OTA/main/firmware/es3c28p/TC_RADIOS_ES3C28P_v1.0.103.bin",
+  "size": 1848384,
+  "sha256": "fce77197ae25e97031a1f23f095339823b403c257e960dda7f7040dd651d02c9",
+  "notes": "Identifies TC RADIOS on HTTP stream requests to fix reproduced Zeno HTTP 401 errors. Other features unchanged. Hardware playback pending."
 }
